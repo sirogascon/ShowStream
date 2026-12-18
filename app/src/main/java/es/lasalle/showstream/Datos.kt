@@ -5,7 +5,10 @@ import androidx.core.text.HtmlCompat
 import androidx.room.*
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
-import retrofit2.http.*
+import retrofit2.http.Body
+import retrofit2.http.GET
+import retrofit2.http.Header
+import retrofit2.http.POST
 
 data class Imagen(val medium: String?, val original: String?)
 data class Puntuacion(val average: Double?)
