@@ -24,6 +24,7 @@ android {
         versionCode = 1
         versionName = "1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        testInstrumentationRunnerArguments["testPassword"] = localProps.getProperty("TEST_PASSWORD", "")
         buildConfigField("String", "AUTH_API_KEY", "\"${localProps.getProperty("AUTH_API_KEY", "")}\"")
     }
     buildFeatures {
@@ -56,3 +57,4 @@ dependencies {
     androidTestImplementation("androidx.test:runner:1.7.0")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
 }
+
